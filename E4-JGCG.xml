@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ESPECIFICACIONES DE TARJETAS GRAFICAS-->
+<TarjetaGrafica> <!-- Tarjetas Gráficas -->
+    <Grafica> <!-- TARJETA GRAFICA 1-->
+        <nombre>GeForce RTX 3080</nombre> <!-- Nombre de la tarjeta gráfica -->
+        <fabricante>NVIDIA</fabricante> <!-- Fabricante de la tarjeta gráfica -->
+        <modelo>RTX 3080</modelo> <!-- Modelo de la tarjeta gráfica -->
+        <Memoria_VRAM>10 GB GDDR6X</Memoria_VRAM> <!-- Memoria VRAM de la tarjeta gráfica -->
+        <Resolucion_Maxima>7680 x 4320</Resolucion_Maxima> <!-- Resolución máxima de la tarjeta gráfica -->
+        <Puertos> <!-- Puertos de la tarjeta gráfica -->
+            <Puerto>HDMI 2.1</Puerto>
+            <Puerto>DisplayPort 1.4a</Puerto>
+        </Puertos> <!-- Cierra Puertos -->
+    </Grafica> <!-- Cierra TARJETA GRAFICA 1 -->
+    <Grafica> <!-- TARJETA GRAFICA 2 -->
+        <nombre>Radeon RX 6800 XT</nombre> <!-- Nombre de la tarjeta gráfica -->
+        <fabricante>AMD</fabricante> <!-- Fabricante de la tarjeta gráfica -->
+        <modelo>RX 6800 XT</modelo> <!-- Modelo de la tarjeta gráfica -->
+        <Memoria_VRAM>16 GB GDDR6</Memoria_VRAM> <!-- Memoria VRAM de la tarjeta gráfica -->
+        <Resolucion_Maxima>7680 x 4320</Resolucion_Maxima> <!-- Resolución máxima de la tarjeta gráfica -->
+        <Puertos> <!-- Puertos de la tarjeta gráfica -->
+            <Puerto>HDMI 2.1</Puerto>
+            <Puerto>DisplayPort 1.4a</Puerto>
+        </Puertos> <!-- Cierra Puertos -->
+    </Grafica> <!-- Cierra TARJETA GRAFICA 2 -->
+    <Grafica> <!-- TARJETA GRAFICA 3 -->
+        <nombre>GeForce GTX 1660 Super</nombre> <!-- Nombre de la tarjeta gráfica -->
+        <fabricante>NVIDIA</fabricante> <!-- Fabricante de la tarjeta gráfica -->
+        <modelo>GTX 1660 Super</modelo> <!-- Modelo de la tarjeta gráfica -->
+        <Memoria_VRAM>6 GB GDDR6</Memoria_VRAM> <!-- Memoria VRAM de la tarjeta gráfica -->
+        <Resolucion_Maxima>7680 x 4320</Resolucion_Maxima>  <!-- Resolución máxima de la tarjeta gráfica -->
+        <Puertos> <!-- Puertos de la tarjeta gráfica -->
+            <Puerto>HDMI 2.0b</Puerto>
+            <Puerto>DisplayPort 1.4</Puerto>
+            <Puerto>DVI-D</Puerto>
+        </Puertos> <!-- Cierra Puertos -->
+    </Grafica> <!-- Cierra TARJETA GRAFICA 3 -->
+    <Grafica> <!-- TARJETA GRAFICA 4 -->
+        <nombre>Radeon RX 5700 XT</nombre> <!-- Nombre de la tarjeta gráfica -->
+        <fabricante>AMD</fabricante> <!-- Fabricante de la tarjeta gráfica -->
+        <modelo>RX 5700 XT</modelo> <!-- Modelo de la tarjeta gráfica -->
+        <Memoria_VRAM>8 GB GDDR6</Memoria_VRAM> <!-- Memoria VRAM de la tarjeta gráfica -->
+        <Resolucion_Maxima>7680 x 4320</Resolucion_Maxima>  <!-- Resolución máxima de la tarjeta gráfica -->
+        <Puertos> <!-- Puertos de la tarjeta gráfica -->
+            <Puerto>HDMI 2.0b</Puerto>
+            <Puerto>DisplayPort 1.4</Puerto>
+        </Puertos> <!-- Cierra Puertos -->
+    </Grafica> <!-- Cierra TARJETA GRAFICA 4 -->
+    <Grafica> <!-- TARJETA GRAFICA 5 -->
+        <nombre>GeForce RTX 5090</nombre> <!-- Nombre de la tarjeta gráfica -->
+        <fabricante>NVIDIA</fabricante> <!-- Fabricante de la tarjeta gráfica -->
+        <modelo>RTX 5090</modelo> <!-- Modelo de la tarjeta gráfica -->
+        <Memoria_VRAM>24 GB GDDR6X</Memoria_VRAM> <!-- Memoria VRAM de la tarjeta gráfica -->
+        <Resolucion_Maxima>7680 x 4320</Resolucion_Maxima> <!-- Resolución máxima de la tarjeta gráfica -->
+        <Puertos> <!-- Puertos de la tarjeta gráfica -->
+            <Puerto>HDMI 2.1</Puerto>
+            <Puerto>DisplayPort 1.4a</Puerto>
+        </Puertos> <!-- Cierra Puertos -->
+    </Grafica> <!-- Cierra TARJETA GRAFICA 5 -->
+</TarjetaGrafica>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- PROYECTO DE DESARROLLO DE SOFTWARE -->
+<Proyectos> <!-- Lista de proyectos -->
+    <Proyecto>  <!-- PROYECTO 1 -->
+        <nombre>Gestión de Inventario</nombre> <!-- Nombre del proyecto -->
+        <objetivo>Desarrollar un sistema para gestionar el inventario de 
+            productos en una tienda.</objetivo> <!-- Objetivo del proyecto -->
+        <Tecnologias> <!-- Tecnologías utilizadas en el proyecto -->
+            <Tecnologia>Java</Tecnologia> <!-- Lenguaje de programación -->
+            <Tecnologia>MySQL</Tecnologia> <!-- Base de datos -->
+            <Tecnologia>HTML/CSS</Tecnologia> <!-- Tecnologías web -->
+        </Tecnologias> <!-- Cierra Tecnologías -->
+        <miembros> <!-- Miembros del equipo de desarrollo -->
+            <miembro>Gabriel Cabrera</miembro> 
+            <miembro>Angel Alvarez</miembro>
+            <miembro>Dulce Bustamante</miembro>
+        </miembros> <!-- Cierra miembros -->
+        <fecha_entrega>19-08-2026</fecha_entrega> <!-- Fecha de entrega del proyecto -->
+    </Proyecto> <!-- Cierra PROYECTO 1 -->
+    <Proyecto> <!-- PROYECTO 2 -->
+        <nombre>Aplicación de Reservas de Hotel</nombre> <!-- Nombre del proyecto -->
+        <objetivo>Desarrollar un sistema para gestionar las reservas de habitaciones en un hotel.</objetivo> <!-- Objetivo del proyecto -->
+        <Tecnologias> <!-- Tecnologías utilizadas en el proyecto -->
+            <Tecnologia>Python</Tecnologia> <!-- Lenguaje de programación -->
+            <Tecnologia>PostgreSQL</Tecnologia> <!-- Base de datos -->
+            <Tecnologia>React</Tecnologia> <!-- Framework web -->
+        </Tecnologias> <!-- Cierra Tecnologías -->
+        <miembros> <!-- Miembros del equipo de desarrollo -->
+            <miembro>Cristian Juarez</miembro>
+            <miembro>Andersson Cuc</miembro>
+        </miembros> <!-- Cierra miembros -->
+        <fecha_entrega>24-09-2026</fecha_entrega> <!-- Fecha de entrega del proyecto -->
+    </Proyecto> <!-- Cierra PROYECTO 2 -->
+    <Proyecto> <!-- PROYECTO 3 -->
+        <nombre>Plataforma de E-learning</nombre> <!-- Nombre del proyecto -->
+        <objetivo>Desarrollar una plataforma para cursos en línea con seguimiento de progreso y evaluaciones.</objetivo> <!-- Objetivo del proyecto -->
+        <Tecnologias> <!-- Tecnologías utilizadas en el proyecto -->
+            <Tecnologia>PHP</Tecnologia> <!-- Lenguaje de programación -->
+            <Tecnologia>MySQL</Tecnologia> <!-- Base de datos -->
+            <Tecnologia>JavaScript</Tecnologia> <!-- Lenguaje de programación -->
+        </Tecnologias> <!-- Cierra Tecnologías -->
+        <miembros> <!-- Miembros del equipo de desarrollo -->
+            <miembro>Allan Bolaños</miembro>
+            <miembro>Diego Culajay</miembro>
+            <miembro>Mario Diaz</miembro>
+        </miembros> <!-- Cierra miembros -->
+        <fecha_entrega>15-11-2026</fecha_entrega> <!-- Fecha de entrega del proyecto -->
+    </Proyecto> <!-- Cierra PROYECTO 3 -->
+    <Proyecto> <!-- PROYECTO 4 -->
+        <nombre>Aplicación de Gestión de Proyectos</nombre> <!-- Nombre del proyecto -->
+        <objetivo>Desarrollar un sistema para gestionar proyectos y tareas en una empresa.</objetivo> <!-- Objetivo del proyecto -->
+        <Tecnologias> <!-- Tecnologías utilizadas en el proyecto -->
+            <Tecnologia>Python</Tecnologia> <!-- Lenguaje de programación -->
+            <Tecnologia>PostgreSQL</Tecnologia> <!-- Base de datos -->
+            <Tecnologia>React</Tecnologia> <!-- Framework web -->
+        </Tecnologias> <!-- Cierra Tecnologías -->
+        <miembros> <!-- Miembros del equipo de desarrollo -->
+            <miembro>Diego De Leon</miembro>
+            <miembro>Eddy Artola</miembro>
+        </miembros> <!-- Cierra miembros -->
+        <fecha_entrega>28-08-2026</fecha_entrega> <!-- Fecha de entrega del proyecto -->
+    </Proyecto> <!-- Cierra PROYECTO 4 -->
+    <Proyecto> <!-- PROYECTO 5 -->
+        <nombre> Sistema de Gestión de Recursos Humanos</nombre> <!-- Nombre del proyecto -->
+        <objetivo>Desarrollar un sistema para gestionar la información de los empleados y sus procesos laborales.</objetivo> <!-- Objetivo del proyecto -->
+        <Tecnologias> <!-- Tecnologías utilizadas en el proyecto -->
+            <Tecnologia>Java</Tecnologia> <!-- Lenguaje de programación -->
+            <Tecnologia>MySQL</Tecnologia> <!-- Base de datos -->
+            <Tecnologia>HTML/CSS</Tecnologia> <!-- Tecnologías web -->
+        </Tecnologias> <!-- Cierra Tecnologías -->
+        <miembros> <!-- Miembros del equipo de desarrollo -->
+            <miembro>Clarence Galindo</miembro> 
+            <miembro>Jefferson Castellanos</miembro>
+        </miembros> <!-- Cierra miembros -->
+        <fecha_entrega>22-12-2026</fecha_entrega> <!-- Fecha de entrega del proyecto -->
+    </Proyecto> <!-- Cierra PROYECTO 5 -->
+</Proyectos> <!-- Cierra Proyectos -->

@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- RECETA PARA PASTELES -->
+ <Pasteles> <!-- Lista de pasteles -->
+    <Pastel> <!-- Pastel de Chocolate -->
+        <nombre>Pastel de Chocolate</nombre>
+        <ingredientes> <!-- Ingredientes para el Pastel de Chocolate -->
+            <ingrediente>2 tazas de harina</ingrediente>
+            <ingrediente>1 taza de azúcar</ingrediente>
+            <ingrediente>1 taza de leche</ingrediente>
+            <ingrediente>1/2 taza de mantequilla</ingrediente>
+            <ingrediente>4 huevos</ingrediente>
+            <ingrediente>1 taza de cacao en polvo</ingrediente>
+            <ingrediente>1 cucharadita de polvo de hornear</ingrediente>
+            <ingrediente>1 pizca de sal</ingrediente>
+        </ingredientes> <!-- Cierra Ingredientes -->
+        <instrucciones> <!-- Instrucciones para el Pastel de Chocolate -->
+            <paso>Precalienta el horno a 180°C (350°F).</paso>
+            <paso>En un bol grande, mezcla la harina, el azúcar, el cacao en polvo, el polvo de hornear y la sal.</paso>
+            <paso>Agrega la mantequilla derretida, los huevos y la leche. Mezcla bien hasta obtener una masa homogénea.</paso>
+            <paso>Vierte la masa en un molde para pastel previamente engrasado.</paso>
+            <paso>Hornea durante 30-35 minutos o hasta que al insertar un palillo en el centro, este salga limpio.</paso>
+            <paso>Deja enfriar antes de desmoldar y decorar a tu gusto.</paso>
+        </instrucciones> <!-- Cierra Instrucciones -->
+        <tiempo> <!-- Tiempo de preparación y horneado -->
+            <preparacion>25 minutos</preparacion>
+            <horneado>30-40 minutos</horneado>
+            <total>55-65 minutos</total>
+        </tiempo> <!-- Cierra Tiempo -->
+        <dificultad>Media</dificultad> <!-- Dificultad del pastel -->
+    </Pastel> <!-- Cierra Pastel de Chocolate -->
+    <Pastel> <!-- Pastel de Vainilla -->
+        <nombre>Pastel de Vainilla</nombre>
+        <ingredientes> <!-- Ingredientes para el Pastel de Vainilla -->
+            <ingrediente>2 tazas de harina</ingrediente>
+            <ingrediente>1 taza de azúcar</ingrediente>
+            <ingrediente>1 taza de leche</ingrediente>
+            <ingrediente>1/2 taza de mantequilla</ingrediente>
+            <ingrediente>4 huevos</ingrediente>
+            <ingrediente>1 cucharadita de polvo de hornear</ingrediente>
+            <ingrediente>1 pizca de sal</ingrediente>
+        </ingredientes> <!-- Cierra Ingredientes -->
+        <instrucciones> <!-- Instrucciones para el Pastel de Vainilla -->
+            <paso>Precalienta el horno a 180°C (350°F).</paso>
+            <paso>En un bol grande, mezcla la harina, el azúcar, el polvo de hornear y la sal.</paso>
+            <paso>Agrega la mantequilla derretida, los huevos y la leche. Mezcla bien hasta obtener una masa homogénea.</paso>
+            <paso>Vierte la masa en un molde para pastel previamente engrasado.</paso>
+            <paso>Hornea durante 30-40 minutos o hasta que al insertar un palillo en el centro, este salga limpio.</paso>
+            <paso>Deja enfriar antes de desmoldar y decorar a tu gusto.</paso>
+        </instrucciones> <!-- Cierra Instrucciones -->
+        <tiempo> <!-- Tiempo de preparación y horneado -->
+            <preparacion>25 minutos</preparacion>
+            <horneado>30-40 minutos</horneado>
+            <total>55-65 minutos</total>
+        </tiempo> <!-- Cierra Tiempo -->
+        <dificultad>Media</dificultad> <!-- Dificultad del pastel -->
+    </Pastel> <!-- Cierra Pastel de Vainilla -->
+    <Pastel> <!-- Pastel de Fresa -->
+        <nombre>Pastel de Fresa</nombre>
+        <ingredientes> <!-- Ingredientes para el Pastel de Fresa -->
+            <ingrediente>2 tazas de harina</ingrediente>
+            <ingrediente>1 taza de azúcar</ingrediente>
+            <ingrediente>1 taza de leche</ingrediente>
+            <ingrediente>1/2 taza de mantequilla</ingrediente>
+            <ingrediente>4 huevos</ingrediente>
+            <ingrediente>1 cucharadita de polvo de hornear</ingrediente>
+            <ingrediente>1 pizca de sal</ingrediente>
+            <ingrediente>1 taza de fresas frescas picadas</ingrediente>
+        </ingredientes> <!-- Cierra Ingredientes -->
+        <instrucciones> <!-- Instrucciones para el Pastel de Fresa -->
+            <paso>Precalienta el horno a 180°C (350°F).</paso>
+            <paso>En un bol grande, mezcla la harina, el azúcar, el polvo de hornear y la sal.</paso>
+            <paso>Agrega la mantequilla derretida, los huevos y la leche. Mezcla bien hasta obtener una masa homogénea.</paso>
+            <paso>Incorpora las fresas picadas a la masa.</paso>
+            <paso>Vierte la masa en un molde para pastel previamente engrasado.</paso>
+            <paso>Hornea durante 30-45 minutos o hasta que al insertar un palillo en el centro, este salga limpio.</paso>
+            <paso>Deja enfriar antes de desmoldar y decorar a tu gusto.</paso>  
+        </instrucciones> <!-- Cierra Instrucciones -->
+            <tiempo> <!-- Tiempo de preparación y horneado -->
+                <preparacion>25 minutos</preparacion>
+                <horneado>30-45 minutos</horneado>
+                <total>55-65 minutos</total>
+            </tiempo> <!-- Cierra Tiempo -->
+        <dificultad>Media</dificultad> <!-- Dificultad del pastel -->
+    </Pastel> <!-- Cierra Pastel de Fresa -->
+    <Pastel> <!-- Pastel de Zanahoria -->
+        <nombre>Pastel de Zanahoria</nombre> 
+        <ingredientes> <!-- Ingredientes para el Pastel de Zanahoria -->
+            <ingrediente>2 tazas de harina</ingrediente>
+            <ingrediente>1 taza de azúcar</ingrediente>
+            <ingrediente>1 taza de leche</ingrediente>
+            <ingrediente>1/2 taza de mantequilla</ingrediente>
+            <ingrediente>4 huevos</ingrediente>
+            <ingrediente>1 cucharadita de polvo de hornear</ingrediente>
+            <ingrediente>1 pizca de sal</ingrediente>
+            <ingrediente>1 taza de zanahorias ralladas</ingrediente>
+        </ingredientes> <!-- Cierra Ingredientes -->
+        <instrucciones> <!-- Instrucciones para el Pastel de Zanahoria -->
+            <paso>Precalienta el horno a 180°C (350°F).</paso>
+            <paso>En un bol grande, mezcla la harina, el azúcar, el polvo de hornear y la sal.</paso>
+            <paso>Agrega la mantequilla derretida, los huevos y la leche. Mezcla bien hasta obtener una masa homogénea.</paso>
+            <paso>Incorpora las zanahorias ralladas a la masa.</paso>
+            <paso>Vierte la masa en un molde para pastel previamente engrasado.</paso>
+            <paso>Hornea durante 35-45 minutos o hasta que al insertar un palillo en el centro, este salga limpio.</paso>
+            <paso>Deja enfriar antes de desmoldar y decorar a tu gusto.</paso>
+        </instrucciones> <!-- Cierra Instrucciones -->
+        <tiempo> <!-- Tiempo de preparación y horneado -->
+            <preparacion>20 minutos</preparacion>
+            <horneado>35-45 minutos</horneado>
+            <total>55-65 minutos</total>
+        </tiempo> <!-- Cierra Tiempo -->
+        <dificultad>Media</dificultad> <!-- Dificultad del pastel -->
+    </Pastel> <!-- Cierra Pastel de Zanahoria -->
+    <Pastel> <!-- Pastel de Limón -->
+        <nombre>Pastel de Limón</nombre>
+        <ingredientes> <!-- Ingredientes para el Pastel de Limón -->
+            <ingrediente>2 tazas de harina</ingrediente>
+            <ingrediente>1 taza de azúcar</ingrediente>
+            <ingrediente>1 taza de leche</ingrediente>
+            <ingrediente>1/2 taza de mantequilla</ingrediente>
+            <ingrediente>4 huevos</ingrediente>
+            <ingrediente>1 cucharadita de polvo de hornear</ingrediente>
+            <ingrediente>1 pizca de sal</ingrediente>
+            <ingrediente>1 taza de limones exprimidos</ingrediente>
+        </ingredientes> <!-- Cierra Ingredientes -->
+        <instrucciones> <!-- Instrucciones para el Pastel de Limón -->
+            <paso>Precalienta el horno a 180°C (350°F).</paso>
+            <paso>En un bol grande, mezcla la harina, el azúcar, el polvo de hornear y la sal.</paso>
+            <paso>Agrega la mantequilla derretida, los huevos y la leche. Mezcla bien hasta obtener una masa homogénea.</paso>
+            <paso>Incorpora los jugos de limón a la masa.</paso>
+            <paso>Vierte la masa en un molde para pastel previamente engrasado.</paso>
+            <paso>Hornea durante 35-45 minutos o hasta que al insertar un palillo en el centro, este salga limpio.</paso>
+            <paso>Deja enfriar antes de desmoldar y decorar a tu gusto.</paso>
+        </instrucciones> <!-- Cierra Instrucciones -->
+        <tiempo> <!-- Tiempo de preparación y horneado -->
+            <preparacion>25 minutos</preparacion>
+            <horneado>35-45 minutos</horneado>
+            <total>60-70 minutos</total>
+        </tiempo> <!-- Cierra Tiempo -->
+        <dificultad>Media</dificultad> <!-- Dificultad del pastel -->
+    </Pastel> <!-- Cierra pastel de limon-->
+ </Pasteles> <!-- Cierra lista de pasteles -->

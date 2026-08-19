@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- RECETAS DE SOPAS-->
+<Sopas> <!-- Lista de sopas -->
+    <Sopa> 
+        <nombre>Sopa de Pollo con Fideos</nombre> <!-- Sopa 1 -->
+        <ingredientes> <!-- Ingredientes para la Sopa de Pollo con Fideos -->
+            <ingrediente>2 pechugas de pollo</ingrediente>
+            <ingrediente>1 zanahoria, pelada y cortada en rodajas</ingrediente>
+            <ingrediente>1 tallo de apio, picado</ingrediente>
+            <ingrediente>1/2 cebolla, picada</ingrediente>
+            <ingrediente>2 dientes de ajo, picados</ingrediente>
+            <ingrediente>1 taza de fideos para sopa</ingrediente>
+            <ingrediente>6 tazas de caldo de pollo</ingrediente>
+            <ingrediente>Sal y pimienta al gusto</ingrediente>
+        </ingredientes> <!-- Cierra Ingredientes -->
+        <instrucciones> <!-- Instrucciones para la Sopa de Pollo con Fideos -->
+            <paso>En una olla grande, hierve las pechugas de pollo en el caldo de pollo durante 20 minutos o hasta que estén cocidas.</paso>
+            <paso>Retira las pechugas de pollo y desmenúzalas.</paso>
+            <paso>Agrega la zanahoria, el apio, la cebolla y el ajo al caldo. Cocina a fuego medio durante 10 minutos.</paso>
+            <paso>Agrega los fideos y cocina según las instrucciones del paquete.</paso>
+            <paso>Regresa el pollo desmenuzado a la olla y mezcla bien. Cocina por 5 minutos más.</paso>
+            <paso>Sazona con sal y pimienta al gusto antes de servir.</paso>
+        </instrucciones> <!-- Cierra Instrucciones -->
+        <tiempo>30-45 minutos</tiempo> <!-- Tiempo de preparación -->
+        <sabor></sabor><!-- Sabor de la sopa -->
+    </Sopa><!-- Cierra Sopa de Pollo con Fideos -->
+    <Sopa>
+        <nombre>Sopa de Verduras</nombre> <!-- Sopa 2 -->
+        <ingredientes> <!-- Ingredientes para la Sopa de Verduras -->
+            <ingrediente>1 zanahoria, pelada y cortada en cubos</ingrediente>
+            <ingrediente>1 papa, pelada y cortada en cubos</ingrediente>
+            <ingrediente>1 calabacín, cortado en cubos</ingrediente>
+            <ingrediente>1/2 cebolla, picada</ingrediente>
+            <ingrediente>2 dientes de ajo, picados</ingrediente>
+            <ingrediente>4 tazas de caldo de verduras</ingrediente>
+            <ingrediente>Sal y pimienta al gusto</ingrediente>
+        </ingredientes> <!-- Cierra Ingredientes -->
+        <instrucciones> <!-- Instrucciones para la Sopa de Verduras -->
+            <paso>En una olla grande, calienta un poco de aceite y sofríe la cebolla y el ajo hasta que estén dorados.</paso>
+            <paso>Agrega la zanahoria, la papa y el calabacín. Cocina por 5 minutos.</paso>
+            <paso>Vierte el caldo de verduras y lleva a ebullición. Reduce el fuego y cocina a fuego lento durante 20 
+                minutos o hasta que las verduras estén tiernas.</paso>
+            <paso>Sazona con sal y pimienta al gusto antes de servir.</paso>
+        </instrucciones> <!-- Cierra Instrucciones -->
+        <tiempo>30-40 minutos</tiempo> <!-- Tiempo de preparación -->
+        <sabor></sabor><!-- Sabor de la sopa -->
+    </Sopa> <!-- Cierra Sopa de Verduras -->
+    <Sopa>
+        <nombre>Sopa de Tomate</nombre> <!-- Sopa 3 -->
+        <ingredientes> <!-- Ingredientes para la Sopa de Tomate -->
+            <ingrediente>2 tomates grandes, pelados y picados</ingrediente>
+            <ingrediente>1/2 cebolla, picada</ingrediente>
+            <ingrediente>2 dientes de ajo, picados</ingrediente>
+            <ingrediente>4 tazas de caldo de tomate</ingrediente>
+            <ingrediente>Sal y pimienta al gusto</ingrediente>
+        </ingredientes> <!-- Cierra Ingredientes -->
+        <instrucciones> <!-- Instrucciones para la Sopa de Tomate -->
+            <paso>En una olla grande, calienta un poco de aceite y sofríe la cebolla y el ajo hasta que estén dorados.</paso>
+            <paso>Agrega los tomates y cocina por 10 minutos.</paso>
+            <paso>Vierte el caldo de tomate y lleva a ebullición. Reduce el fuego y cocina a fuego lento durante 
+                20 minutos o hasta que los sabores estén bien combinados.</paso>
+            <paso>Sazona con sal y pimienta al gusto antes de servir.</paso>
+        </instrucciones> <!-- Cierra Instrucciones -->
+        <tiempo>30-45 minutos</tiempo> <!-- Tiempo de preparación -->
+        <sabor></sabor><!-- Sabor de la sopa -->
+    </Sopa> <!-- Cierra Sopa de Tomate -->
+    <Sopa>
+        <nombre>Sopa con carne de res</nombre> <!-- Sopa 4 -->
+        <ingredientes> <!-- Ingredientes para la Sopa con carne de res -->
+            <ingrediente>500 g de carne de res, cortada en cubos</ingrediente>
+            <ingrediente>1 zanahoria, pelada y cortada en rodajas</ingrediente>
+            <ingrediente>1 papa, pelada y cortada en cubos</ingrediente>
+            <ingrediente>1/2 cebolla, picada</ingrediente>
+            <ingrediente>2 dientes de ajo, picados</ingrediente>
+            <ingrediente>4 tazas de caldo de res</ingrediente>
+            <ingrediente>Sal y pimienta al gusto</ingrediente>
+        </ingredientes> <!-- Cierra Ingredientes -->
+        <instrucciones> <!-- Instrucciones para la Sopa con carne de res -->
+            <paso>En una olla grande, calienta un poco de aceite y sofríe la cebolla y el ajo hasta que estén dorados.</paso>
+            <paso>Agrega la carne de res y cocina hasta que esté bien cocida.</paso>
+            <paso>Añade la zanahoria, la papa y el caldo de res. Lleva a ebullición. Reduce el fuego y cocina a fuego lento 
+                durante 20 minutos o hasta que las verduras estén tiernas.</paso>
+            <paso>Sazona con sal y pimienta al gusto antes de servir.</paso>
+        </instrucciones> <!-- Cierra Instrucciones -->
+        <tiempo>40-50 minutos</tiempo> <!-- Tiempo de preparación -->
+        <sabor></sabor><!-- Sabor de la sopa -->
+    </Sopa> <!-- Cierra Sopa con carne de res -->
+    <Sopa>
+        <nombre>Sopa de Papa y Queso</nombre> <!-- Sopa 5 -->
+        <ingredientes> <!-- Ingredientes para la Sopa de Papa y Queso -->
+            <ingrediente>2 papas, peladas y cortadas en cubos</ingrediente>
+            <ingrediente>1/2 cebolla, picada</ingrediente>
+            <ingrediente>2 dientes de ajo, picados</ingrediente>
+            <ingrediente>4 tazas de caldo de pollo</ingrediente>
+            <ingrediente>100 g de queso rallado</ingrediente>
+            <ingrediente>Sal y pimienta al gusto</ingrediente>
+        </ingredientes> <!-- Cierra Ingredientes -->
+        <instrucciones> <!-- Instrucciones para la Sopa de Papa y Queso -->
+            <paso>En una olla grande, calienta un poco de aceite y sofríe la cebolla y el ajo hasta que estén dorados.</paso>
+            <paso>Agrega las papas y cocina por 10 minutos.</paso>
+            <paso>Vierte el caldo de pollo y lleva a ebullición. Reduce el fuego y cocina a fuego lento durante 20 
+                minutos o hasta que las papas estén tiernas.</paso>
+            <paso>Añade el queso rallado y mezcla hasta que se derrita. Sazona con sal y pimienta al gusto antes de servir.</paso>
+        </instrucciones> <!-- Cierra Instrucciones -->
+        <tiempo>35-45 minutos</tiempo> <!-- Tiempo de preparación -->
+        <sabor></sabor><!-- Sabor de la sopa -->
+    </Sopa> <!-- Cierra Sopa de Papa y Queso -->
+</Sopas>
